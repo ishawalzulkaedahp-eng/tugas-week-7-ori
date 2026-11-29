@@ -1,0 +1,15 @@
+Dataset: 560 baris | latih 448 | uji 112 | positif(1)=Lolos
+
+== Stratified 5-Fold CV (data latih) ==
+Baseline (Dummy most_frequent)     accuracy=53.12%(+-0.26) precision=0.00% recall=0.00% f1=0.00% auc=0.5000
+Logistic Regression                accuracy=77.00%(+-2.34) precision=75.40% recall=75.71% f1=75.52% auc=0.8669
+MLPClassifier (Tuned)              accuracy=77.44%(+-3.38) precision=75.86% recall=76.19% f1=75.99% auc=0.8684
+Random Forest (Tuned)              accuracy=78.78%(+-4.21) precision=78.88% recall=74.76% f1=76.70% auc=0.8622
+
+Model terbaik: Random Forest (Tuned) {'max_depth': None, 'min_samples_leaf': 1, 'n_estimators': 200}
+Threshold terpilih (OOF): 0.4
+
+[Uji] Threshold 0.50: TN=53 FP=7 FN=16 TP=36 | acc=79.46% prec=83.72% rec=69.23% f1=75.79% auc=0.8755
+
+[Uji] Threshold 0.4: TN=45 FP=15 FN=13 TP=39 | acc=75.00% prec=72.22% rec=75.00% f1=73.58% auc=0.8755
+[Uji] Baseline: acc=53.57% prec=0.00% rec=0.00% f1=0.00%
